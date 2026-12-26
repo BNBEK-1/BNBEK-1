@@ -1,4 +1,4 @@
-<img src="./assets/vivek-patel.svg" width="100%" alt="Vivek Patel — Learning. Building. Contributing.">
+<img src="https://raw.githubusercontent.com/BNBEK-1/BNBEK-1/f5fd7a3c585a07066ac2f0217c86a374781630f8/assets/vivek-patel.svg" width="100%" alt="Vivek Patel — Learning. Building. Contributing.">
 
 <p align="center"><strong>B.Tech student in Artificial Intelligence &amp; Machine Learning</strong></p>
 
