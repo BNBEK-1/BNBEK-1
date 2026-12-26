@@ -1,4 +1,4 @@
-<img src="./assets/vivek-patel.svg" width="100%" alt="Vivek Patel — Exploring AI. Building Products. Solving Problems.">
+<img src="./assets/vivek-patel.svg" width="100%" alt="Vivek Patel — Learning. Building. Contributing.">
 
 <p align="center"><strong>B.Tech student in Artificial Intelligence &amp; Machine Learning</strong></p>
 
