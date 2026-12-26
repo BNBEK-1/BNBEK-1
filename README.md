@@ -6,20 +6,17 @@ I’m Vivek. I’m curious about how search systems find evidence and when an AI
 
 ## Featured projects
 
-<table>
-<tr>
-<td width="38%" align="center"><a href="https://github.com/BNBEK-1/scifact-claim-checker"><img width="100%" src="https://raw.githubusercontent.com/BNBEK-1/scifact-claim-checker/main/ui-preview.svg" alt="SciFact interface preview"></a></td>
-<td width="62%"><strong><a href="https://github.com/BNBEK-1/scifact-claim-checker">SciFact Claim Checker</a></strong><br><sub>Python · Streamlit</sub><p>Which sentences support a scientific claim? I compare BM25, dense and hybrid retrieval, then test when the checker should return “not enough evidence.”</p><a href="https://github.com/BNBEK-1/scifact-claim-checker/blob/main/evaluate.py">Evaluation code ↗</a></td>
-</tr>
-<tr>
-<td width="38%" align="center"><a href="https://github.com/BNBEK-1/vivek-creates"><img width="100%" src="https://raw.githubusercontent.com/BNBEK-1/vivek-creates/main/docs/preview.png" alt="Resume editor start screen"></a></td>
-<td width="62%"><strong><a href="https://github.com/BNBEK-1/vivek-creates">vivek.creates</a></strong><br><sub>React · TypeScript · Web Workers</sub><p>Compare a resume with a target role, review each suggested edit and export a single-column PDF or DOCX in the browser.</p><a href="https://github.com/BNBEK-1/vivek-creates">Explore the editor ↗</a></td>
-</tr>
-<tr>
-<td width="38%" align="center"><a href="https://github.com/BNBEK-1/launchpad-placement-tracker"><img width="100%" src="https://raw.githubusercontent.com/BNBEK-1/launchpad-placement-tracker/main/screenshots/preview.png" alt="Launchpad application dashboard"></a></td>
-<td width="62%"><strong><a href="https://github.com/BNBEK-1/launchpad-placement-tracker">Launchpad</a></strong><br><sub>JavaScript · HTML · CSS</sub><p>Keep internship and job applications in one place. Filter opportunities by stage and check how many led to interviews or offers.</p><a href="https://bnbek-1.github.io/launchpad-placement-tracker/">Try the live demo ↗</a></td>
-</tr>
-</table>
+<a href="https://github.com/BNBEK-1/scifact-claim-checker"><img src="./assets/scifact-showcase.svg" width="100%" alt="SciFact Claim Checker — Python · Streamlit. Open the repository."></a>
+
+Which sentences support a scientific claim? I compare BM25, dense and hybrid retrieval, then test when the checker should return “not enough evidence.” [Evaluation code ↗](https://github.com/BNBEK-1/scifact-claim-checker/blob/main/evaluate.py)
+
+<a href="https://github.com/BNBEK-1/vivek-creates"><img src="./assets/vivek-creates-showcase.svg" width="100%" alt="vivek.creates — React · TypeScript · Web Workers. Open the repository."></a>
+
+Compare a resume with a target role, review each suggested edit and export a single-column PDF or DOCX in the browser. [Explore the editor ↗](https://github.com/BNBEK-1/vivek-creates)
+
+<a href="https://github.com/BNBEK-1/launchpad-placement-tracker"><img src="./assets/launchpad-showcase.svg" width="100%" alt="Launchpad — JavaScript · HTML · CSS. Open the repository."></a>
+
+Keep internship and job applications in one place. Filter opportunities by stage and check how many led to interviews or offers. [Try the live demo ↗](https://bnbek-1.github.io/launchpad-placement-tracker/)
 
 ## Tools I use
 
