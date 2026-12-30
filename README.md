@@ -24,11 +24,11 @@ Keep internship and job applications in one place. Filter opportunities by stage
 
 ## Open source
 
-Three of my merged pull requests in [MeetOnMemory](https://github.com/imuniqueshiv/MeetOnMemory)
+Selected merged contributions to [MeetOnMemory](https://github.com/imuniqueshiv/MeetOnMemory)
 
-- [Built a backlog page for topics deferred during meetings](https://github.com/imuniqueshiv/MeetOnMemory/pull/2341)
-- [Added topic summaries to the meeting details page](https://github.com/imuniqueshiv/MeetOnMemory/pull/2340)
-- [Fixed organization selection in the meeting health dashboard](https://github.com/imuniqueshiv/MeetOnMemory/pull/2339)
+- [Search safety · #1941](https://github.com/imuniqueshiv/MeetOnMemory/pull/1941) — Escaped user input so MongoDB searches treat special characters as literal text.
+- [Accessibility · #1027](https://github.com/imuniqueshiv/MeetOnMemory/pull/1027) — Labeled the previous and next buttons and marked the current page for screen readers.
+- [Meeting room layout · #1786](https://github.com/imuniqueshiv/MeetOnMemory/pull/1786) — Removed duplicate navigation and added a regression test for the meeting room footer.
 
 ## Currently learning
 
